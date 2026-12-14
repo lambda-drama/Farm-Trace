@@ -37,6 +37,8 @@ bench install-app farmtrace
 
 Then open the site, log in and search for **Farm Trace** in the awesome bar (`Ctrl`/`Cmd` + `K`).
 
+**The app tile.** Farm Trace ships its own tile - a green square with a farmer watering a seedling - so every site shows the same mark. It is on the site's apps screen as soon as the app is installed, and it opens the **Farm Trace** workspace. A site that draws its desk as a grid of **Desktop Icons** instead of an apps screen gets the tile placed on that grid too, along with the app's own sidebar for the registers.
+
 **Who can use it.** Every DocType in Farm Trace grants its rights to the **System Manager** role only. Either give your users System Manager, or create a role for them and grant the rights you want in *Role Permission Manager* (see section 10).
 
 **What the server needs.** The app uses libraries that ship with a normal bench: `requests` (the KoboToolbox API), Pillow (photo rotation) and `python-barcode` (barcode images). If barcode generation reports a missing library, install it into the bench environment (`./env/bin/pip install python-barcode`) and try again.
@@ -242,7 +244,7 @@ When a Farm or Farm Purchase Intake submission names a farmer who does not exist
 
 | Workspace | What is on it |
 | --- | --- |
-| **Farm Trace** | shortcuts to Farm, Farmer, Farmer Group and Farm Purchases; cards for the master DocTypes (Farm, Farmer, Farmer Group), the trainings group (Farmer Training, Farmer Training Method, Farmer Training Status, Farmer Training Topic, Topic Category) and the geography group (Farmer Group, Village, Ward, District, State, Country) |
+| **Farm Trace** | shortcuts to Farm, Farmer, Farmer Group and Farm Purchases; cards **Farm Data** (Farm, Farmer, Farmer Group, Farm Purchase Intake), **Trainings** (Farmer Training, Farmer Training Status, Farmer Training Method, Farmer Training Topic, Topic Category), **Geography** (Village, Ward, District, State, Country), **Registers** (Agent, Agent Type, Crop, Farmer Season, Barcode) and **KoboToolbox** (Kobo Toolbox Settings, Kobo Form Configuration, Kobo Sync Log) |
 | **FarmTrace Dashboard** | number cards for Farm, Farmer, Farmer Groups, Village, Ward, District and States, plus the Farms Map and satellite map of every farm that has coordinates |
 | **Purchase Dashboard** | number cards Farmers, Farms, Hectares, Kg bought, Kg dispatched, Open markets; charts Kg bought per week, Procurement by Region, Procurement by Farmer Group, Procurement by Payment Method, Payment by Mobile Service Provider, Kg bought by district, Purchase Summary by Gender; panels Compliance by standard, Field activity, Premium to farmers, Contracts, Markets still open, Groups, Latest purchases, Officer activity |
 | **KoboToolbox** | shortcuts to Kobo Settings, Kobo Configuration, Kobo Sync Log and Farm Purchase Intake |
