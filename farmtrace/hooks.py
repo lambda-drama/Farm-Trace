@@ -5,21 +5,29 @@ app_description = "Farm Trace"
 app_email = "martialmania19@gmail.com"
 app_license = "agpl-3.0"
 
+# The app's own mark: a green tile carrying the farmer watering a seedling. Shipping it with the
+# app, rather than leaving a site to upload one, is what makes every site show the same tile.
+app_logo_url = "/assets/farmtrace/icons/farmtrace.svg"
+
 # Apps
 # ------------------
 
 # required_apps = []
 
-# Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "farmtrace",
-# 		"logo": "/assets/farmtrace/logo.png",
-# 		"title": "Farm Trace",
-# 		"route": "/farmtrace",
-# 		"has_permission": "farmtrace.api.permission.has_app_permission"
-# 	}
-# ]
+# Each item in the list will be shown as an app in the apps page (v16's apps screen)
+add_to_apps_screen = [
+	{
+		"name": app_name,
+		# Drawn in a 54x54 box on the apps screen, which is why the artwork is square.
+		"logo": app_logo_url,
+		"title": app_title,
+		# The tile opens the app's workspace (``<module>/workspace/``), which carries the farm,
+		# farmer and training registers plus the dashboards and the KoboToolbox intake.
+		"route": "/desk/farm-trace",
+		# Queue it with the other business apps, ahead of the framework tile (which sorts last).
+		"sequence_id": 70,
+	}
+]
 
 
 # Includes in <head>
@@ -93,6 +101,12 @@ importable_doctypes = ["Dashboard Chart", "Number Card"]
 
 # Installation
 # ------------
+
+# Put the app's tile on a site that installs it, and repair it on every migrate. A site whose
+# desktop page is the v16 default (`Apps`) needs neither: the tile there comes from the
+# `add_to_apps_screen` hook above, which is read on every boot. See setup/desktop_icon.py.
+after_install = ["farmtrace.setup.desktop_icon.sync_farmtrace_desktop_icon"]
+after_migrate = ["farmtrace.setup.desktop_icon.sync_farmtrace_desktop_icon"]
 
 # Fixtures (Custom HTML Block panels created/updated during migrate)
 fixtures = [
@@ -199,6 +213,13 @@ doc_events = {
 		"on_submit": "farmtrace.controller.purchase_receipt.update_intake_receipt_status",
 		"on_cancel": "farmtrace.controller.purchase_receipt.clear_intake_receipt_status",
 		"on_trash": "farmtrace.controller.purchase_receipt.clear_intake_receipt_status_on_trash",
+	},
+	"Desktop Settings": {
+		# Switching the desk to the `Desktop Icons` grid is what makes a site have one, and core
+		# seeds it from a job that can stop before it reaches this app. This puts the app's row
+		# and its place in the layouts users already saved on the same save, so the tile is on
+		# the grid the moment the switch lands. See setup/desktop_icon.py.
+		"on_update": "farmtrace.setup.desktop_icon.sync_on_desktop_settings_update",
 	},
 }
 

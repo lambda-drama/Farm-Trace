@@ -1,34 +1,28 @@
 {
+ "app": "farmtrace",
  "charts": [],
- "content": "[{\"id\":\"qaAVw35Hci\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Farm Trace</span>\",\"col\":12}},{\"id\":\"qT5lKwdvfg\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Farm\",\"col\":3}},{\"id\":\"NzXjg8kxIk\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Farmer\",\"col\":3}},{\"id\":\"6uxT_WLeBF\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Farmer Group\",\"col\":3}},{\"id\":\"8Ka1bC1nnY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Farm Purchases\",\"col\":3}},{\"id\":\"McBRDCy0ol\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"3VhSn7nkWM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"separator\",\"col\":12}},{\"id\":\"oUdLTP937l\",\"type\":\"card\",\"data\":{\"card_name\":\"Master Doctype\",\"col\":4}},{\"id\":\"b21s4sD7uo\",\"type\":\"card\",\"data\":{\"card_name\":\"Trainings\",\"col\":4}},{\"id\":\"jp4pnMRlG8\",\"type\":\"card\",\"data\":{\"card_name\":\"Geographical\",\"col\":4}},{\"id\":\"UmuJXz6loX\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"separator\",\"col\":12}}]",
- "creation": "2026-01-10 22:53:37.378829",
- "custom_blocks": [
-  {
-   "custom_block_name": "separator",
-   "label": "separator"
-  }
- ],
+ "content": "[{\"id\": \"farmTraceHeader\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Farm Trace</b></span>\", \"col\": 12}}, {\"id\": \"farmTraceIntro\", \"type\": \"paragraph\", \"data\": {\"text\": \"Farms, farmers and procurement, the trainings and geography they are recorded against, and the KoboToolbox intake that traces every purchase back to the farmer who grew it.\", \"col\": 12}}, {\"id\": \"farmTraceShortcutFarm\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Farm\", \"col\": 3}}, {\"id\": \"farmTraceShortcutFarmer\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Farmer\", \"col\": 3}}, {\"id\": \"farmTraceShortcutFarmerGroup\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Farmer Group\", \"col\": 3}}, {\"id\": \"farmTraceShortcutFarmPurchases\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Farm Purchases\", \"col\": 3}}, {\"id\": \"farmTraceCardFarmData\", \"type\": \"card\", \"data\": {\"card_name\": \"Farm Data\", \"col\": 4}}, {\"id\": \"farmTraceCardTrainings\", \"type\": \"card\", \"data\": {\"card_name\": \"Trainings\", \"col\": 4}}, {\"id\": \"farmTraceCardGeography\", \"type\": \"card\", \"data\": {\"card_name\": \"Geography\", \"col\": 4}}, {\"id\": \"farmTraceCardRegisters\", \"type\": \"card\", \"data\": {\"card_name\": \"Registers\", \"col\": 4}}, {\"id\": \"farmTraceCardKoboToolbox\", \"type\": \"card\", \"data\": {\"card_name\": \"KoboToolbox\", \"col\": 4}}]",
+ "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "table",
- "idx": 0,
- "indicator_color": "blue",
+ "icon": "sprout",
+ "indicator_color": "green",
  "is_hidden": 0,
  "label": "Farm Trace",
  "links": [
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Master Doctype",
-   "link_count": 3,
-   "link_type": "DocType",
+   "label": "Farm Data",
+   "link_count": 4,
    "onboard": 0,
    "type": "Card Break"
   },
   {
    "hidden": 0,
+   "icon": "sprout",
    "is_query_report": 0,
    "label": "Farm",
    "link_count": 0,
@@ -39,6 +33,7 @@
   },
   {
    "hidden": 0,
+   "icon": "user-round",
    "is_query_report": 0,
    "label": "Farmer",
    "link_count": 0,
@@ -49,6 +44,7 @@
   },
   {
    "hidden": 0,
+   "icon": "users",
    "is_query_report": 0,
    "label": "Farmer Group",
    "link_count": 0,
@@ -59,15 +55,26 @@
   },
   {
    "hidden": 0,
+   "icon": "truck",
+   "is_query_report": 0,
+   "label": "Farm Purchase Intake",
+   "link_count": 0,
+   "link_to": "Farm Purchase Intake",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
    "is_query_report": 0,
    "label": "Trainings",
    "link_count": 5,
-   "link_type": "DocType",
    "onboard": 0,
    "type": "Card Break"
   },
   {
    "hidden": 0,
+   "icon": "graduation-cap",
    "is_query_report": 0,
    "label": "Farmer Training",
    "link_count": 0,
@@ -78,16 +85,7 @@
   },
   {
    "hidden": 0,
-   "is_query_report": 0,
-   "label": "Farmer Training Method",
-   "link_count": 0,
-   "link_to": "Farmer Training Method",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
+   "icon": "clipboard-check",
    "is_query_report": 0,
    "label": "Farmer Training Status",
    "link_count": 0,
@@ -98,6 +96,18 @@
   },
   {
    "hidden": 0,
+   "icon": "list-checks",
+   "is_query_report": 0,
+   "label": "Farmer Training Method",
+   "link_count": 0,
+   "link_to": "Farmer Training Method",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "book-open",
    "is_query_report": 0,
    "label": "Farmer Training Topic",
    "link_count": 0,
@@ -108,6 +118,7 @@
   },
   {
    "hidden": 0,
+   "icon": "tags",
    "is_query_report": 0,
    "label": "Topic Category",
    "link_count": 0,
@@ -119,24 +130,14 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Geographical",
-   "link_count": 6,
-   "link_type": "DocType",
+   "label": "Geography",
+   "link_count": 5,
    "onboard": 0,
    "type": "Card Break"
   },
   {
    "hidden": 0,
-   "is_query_report": 0,
-   "label": "Farmer Group",
-   "link_count": 0,
-   "link_to": "Farmer Group",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
+   "icon": "map-pin",
    "is_query_report": 0,
    "label": "Village",
    "link_count": 0,
@@ -147,6 +148,7 @@
   },
   {
    "hidden": 0,
+   "icon": "map",
    "is_query_report": 0,
    "label": "Ward",
    "link_count": 0,
@@ -157,6 +159,7 @@
   },
   {
    "hidden": 0,
+   "icon": "map",
    "is_query_report": 0,
    "label": "District",
    "link_count": 0,
@@ -167,6 +170,7 @@
   },
   {
    "hidden": 0,
+   "icon": "flag",
    "is_query_report": 0,
    "label": "State",
    "link_count": 0,
@@ -177,6 +181,7 @@
   },
   {
    "hidden": 0,
+   "icon": "globe",
    "is_query_report": 0,
    "label": "Country",
    "link_count": 0,
@@ -184,9 +189,113 @@
    "link_type": "DocType",
    "onboard": 0,
    "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registers",
+   "link_count": 5,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "icon": "id-card",
+   "is_query_report": 0,
+   "label": "Agent",
+   "link_count": 0,
+   "link_to": "Agent",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "contact-round",
+   "is_query_report": 0,
+   "label": "Agent Type",
+   "link_count": 0,
+   "link_to": "Agent Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "wheat",
+   "is_query_report": 0,
+   "label": "Crop",
+   "link_count": 0,
+   "link_to": "Crop",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "calendar-range",
+   "is_query_report": 0,
+   "label": "Farmer Season",
+   "link_count": 0,
+   "link_to": "Farmer Season",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "barcode",
+   "is_query_report": 0,
+   "label": "Barcode",
+   "link_count": 0,
+   "link_to": "Barcode",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "KoboToolbox",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "icon": "settings",
+   "is_query_report": 0,
+   "label": "Kobo Toolbox Settings",
+   "link_count": 0,
+   "link_to": "Kobo Toolbox Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "clipboard-list",
+   "is_query_report": 0,
+   "label": "Kobo Form Configuration",
+   "link_count": 0,
+   "link_to": "Kobo Form Configuration",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "activity",
+   "is_query_report": 0,
+   "label": "Kobo Sync Log",
+   "link_count": 0,
+   "link_to": "Kobo Sync Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
   }
  ],
- "modified": "2026-02-19 22:29:05.989890",
+ "modified": "2026-12-14 12:00:00.000000",
  "modified_by": "Administrator",
  "module": "Farm Trace",
  "name": "Farm Trace",
@@ -195,8 +304,9 @@
  "parent_page": "",
  "public": 1,
  "quick_lists": [],
+ "restrict_to_domain": "",
  "roles": [],
- "sequence_id": 22.0,
+ "sequence_id": 70.0,
  "shortcuts": [
   {
    "color": "Grey",
@@ -209,14 +319,6 @@
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "Farm Purchases",
-   "link_to": "Farm Purchase Intake",
-   "stats_filter": "[]",
-   "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "doc_view": "List",
    "label": "Farmer",
    "link_to": "Farmer",
    "stats_filter": "[]",
@@ -229,7 +331,17 @@
    "link_to": "Farmer Group",
    "stats_filter": "[]",
    "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Farm Purchases",
+   "link_to": "Farm Purchase Intake",
+   "stats_filter": "[]",
+   "type": "DocType"
   }
  ],
- "title": "Farm Trace"
+ "standard": 1,
+ "title": "Farm Trace",
+ "type": "Workspace"
 }
