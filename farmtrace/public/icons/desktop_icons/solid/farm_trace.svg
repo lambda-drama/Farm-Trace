@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none" role="img" aria-label="Farm Trace">
+	<title>Farm Trace</title>
+	<defs>
+		<linearGradient id="ftTileSolid" x1="64" y1="0" x2="64" y2="128" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#2FB865"/>
+			<stop offset="1" stop-color="#0B6E35"/>
+		</linearGradient>
+	</defs>
+	<!-- Solid desktop-icon style: the app's fill-and-mark tile. -->
+	<rect width="128" height="128" rx="30" fill="url(#ftTileSolid)"/>
+	<g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+		<!-- The bed the seedlings are planted in. -->
+		<path d="M8 100h112"/>
+		<!-- The farmer: wide-brimmed hat, head, body and legs. -->
+		<rect x="26" y="28" width="50" height="8" rx="4" fill="#FFFFFF" stroke="none"/>
+		<path d="M40 29V15h22v14" fill="#FFFFFF" fill-opacity=".18"/>
+		<circle cx="51" cy="45" r="7" fill="#FFFFFF" fill-opacity=".18"/>
+		<path d="M51 52v4"/>
+		<rect x="41" y="56" width="20" height="27" rx="6" fill="#FFFFFF" fill-opacity=".18"/>
+		<path d="M46 83v17M56 83v17"/>
+		<!-- The arm holding the watering can out over the bed. -->
+		<path d="M61 60 70 58"/>
+		<!-- Watering can: body, handle and spout. -->
+		<rect x="70" y="50" width="22" height="20" rx="3" fill="#FFFFFF" fill-opacity=".18"/>
+		<path d="M75 50v-8h12v8"/>
+		<path d="M92 55 104 66"/>
+		<!-- Water falling from the spout onto the seedling below it. -->
+		<circle cx="99" cy="75" r="2.4" fill="#FFFFFF" stroke="none"/>
+		<circle cx="107" cy="78" r="2.4" fill="#FFFFFF" stroke="none"/>
+		<!-- The seedling, planted in the bed the water lands on. -->
+		<path d="M104 100V90"/>
+		<path d="M104 95c-7-.5-11-6-10-12 6 .5 10 6 10 12"/>
+		<path d="M104 95c7-.5 11-6 10-12-6 .5-10 6-10 12"/>
+	</g>
+</svg>
